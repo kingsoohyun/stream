@@ -301,3 +301,17 @@ backToTop.addEventListener("click", () => {
                 : "smooth"
     });
 });
+
+// Home section navigation
+document.querySelectorAll('.social-home-section, .youtube-section')
+    .forEach(section => {
+        section.addEventListener('click', (e) => {
+            // 내부 링크나 버튼의 기존 동작은 유지
+            if (e.target.closest('a, button')) return;
+
+            const link = section.querySelector('.section-head a');
+            if (link) {
+                window.location.href = link.href;
+            }
+        });
+    });

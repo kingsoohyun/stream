@@ -853,6 +853,17 @@ footer {
     display: none;
 }
 
+/* Home section clickable */
+.social-home-section,
+.youtube-section {
+    cursor: pointer;
+}
+
+.social-home-section .section-head,
+.youtube-section .section-head {
+    cursor: pointer;
+}
+
 
 /* =========================================================
    Mobile
