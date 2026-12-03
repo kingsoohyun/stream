@@ -216,11 +216,15 @@
           "url": "https://seoul.scourt.go.kr/common/util/safind_result.jsp"
         },
         {
-          "label": "⑬ 12/7 공판 기일(9차, 10차)",
+          "label": "⑬ 12/3 법원, 피고인 보석 신청 인용",
+          "url": "https://n.news.naver.com/mnews/article/001/0016478815?sid=102"
+        },
+        {
+          "label": "⑭ 12/7 공판 기일(9차, 10차)",
           "url": ""
         },
         {
-          "label": "⑭ 12/24 공판 기일(11차, 12차)",
+          "label": "⑮ 12/24 공판 기일(11차, 12차)",
           "url": ""
         }
       ]
