@@ -45,6 +45,10 @@
       "name": "프로모션"
     },
     {
+      "id": "interview",
+      "name": "인터뷰"
+    },
+    {
       "id": "airport",
       "name": "공항"
     },
@@ -57,20 +61,8 @@
       "name": "AAA2026"
     },
     {
-      "id": "interview",
-      "name": "인터뷰"
-    },
-    {
       "id": "etc",
       "name": "기타"
-    },
-    {
-      "id": "song",
-      "name": "\uD83C\uDFA7"
-    },
-    {
-      "id": "disneyplus",
-      "name": "Disney+"
     }
   ]
 }
