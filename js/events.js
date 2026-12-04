@@ -570,7 +570,7 @@ function renderTimeline(events) {
         const timelineHtml = selectedYears.map(year => {
             const yearEvents = events
                 .filter(event => String(event.date).substring(0, 4) === year)
-                .sort((a, b) => String(a.date).localeCompare(String(b.date)));
+                .sort((a, b) => String(b.date).localeCompare(String(a.date)));
             if (!yearEvents.length) return "";
 
             return `
