@@ -3246,7 +3246,14 @@
           "label": "출국",
           "kind": "youtube",
           "url": "https://www.youtube.com/watch?v=mS6HlaADEsM"
+        },
+        {
+          "label": "대만 CTS",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=f9Z5ODpgnqo"
         }
+
+
       ]
     }
   ]
