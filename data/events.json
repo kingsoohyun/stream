@@ -3241,7 +3241,13 @@
       "title": "2026 아시아 아티스트 어워즈(AAA)",
       "lat": 22.703304404259576,
       "lng": 120.29473352088854,
-      "links": []
+      "links": [
+        {
+          "label": "출국",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=mS6HlaADEsM"
+        }
+      ]
     }
   ]
 }
