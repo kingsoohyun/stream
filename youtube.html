@@ -781,23 +781,62 @@
     // 정렬
     // ---------------------------------------------------------
 
+
     function sortVideos(list, type) {
+
         return [...list].sort((a, b) => {
+
             if (type === 'views') {
-                return (Number(b.views) || 0) - (Number(a.views) || 0);
+                return (
+                    (Number(b.views) || 0)
+                    -
+                    (Number(a.views) || 0)
+                );
             }
 
             if (type === 'likes') {
-                return (Number(b.likes) || 0) - (Number(a.likes) || 0);
+                return (
+                    (Number(b.likes) || 0)
+                    -
+                    (Number(a.likes) || 0)
+                );
             }
 
+            // 정확한 업로드 시각
+            const timeA = getVideoTimestamp(a);
+            const timeB = getVideoTimestamp(b);
+
+            // 오래된순
             if (type === 'oldest') {
-                return parseDate(a.date) - parseDate(b.date);
+                return timeA - timeB;
             }
 
-            return parseDate(b.date) - parseDate(a.date);
+            // 최신순
+            return timeB - timeA;
         });
     }
+
+
+    // ---------------------------------------------------------
+    // 업로드 시각
+    // ---------------------------------------------------------
+
+    function getVideoTimestamp(video) {
+
+        if (video.publishedAt) {
+
+            const timestamp =
+                Date.parse(video.publishedAt);
+
+            if (Number.isFinite(timestamp)) {
+                return timestamp;
+            }
+        }
+
+        // 기존 JSON 호환
+        return parseDate(video.date);
+    }
+
 
 
     function initializeFiltersFromUrl() {
