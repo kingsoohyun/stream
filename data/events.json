@@ -3256,6 +3256,11 @@
           "label": "東森新聞",
           "kind": "youtube",
           "url": "https://youtu.be/PL0m0KA5BXI"
+        },
+        {
+          "label": "\uD83C\uDFA5",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/shorts/ONQtj048ap4"
         }
       ]
     }
