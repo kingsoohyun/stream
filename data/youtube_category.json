@@ -1,6 +1,10 @@
 {
   "categories": [
     {
+      "id": "AAA2026",
+      "name": "AAA2026"
+    },
+    {
       "id": "knockoff",
       "name": "넉오프"
     },
@@ -55,10 +59,6 @@
     {
       "id": "awards",
       "name": "시상식"
-    },
-    {
-      "id": "AAA2026",
-      "name": "AAA2026"
     },
     {
       "id": "etc",
