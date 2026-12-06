@@ -561,7 +561,17 @@
         },
         {
           "title": "드라마 · 한류 시상식",
+          "new": true,
           "items": [
+            {
+              "title": "아시아 아티스트 어워즈 타임리스 아티스트",
+              "links": [
+                {
+                  "label": "2026",
+                  "url": "https://m.entertain.naver.com/home/article/108/0003492789"
+                }
+              ]
+            },
             {
               "title": "아시아 아티스트 어워즈 대상 올해의 배우",
               "links": [
