@@ -3271,6 +3271,11 @@
           "label": "인터뷰",
           "kind": "article",
           "url": "https://m.entertain.naver.com/now/article/108/0003492789"
+        },
+        {
+          "label": "입국",
+          "kind": "youtube",
+          "url": "https://www.youtube.com/watch?v=-N-4mkHtU3Y"
         }
       ]
     }
