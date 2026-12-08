@@ -3281,6 +3281,11 @@
           "label": "입국",
           "kind": "youtube",
           "url": "https://www.youtube.com/watch?v=-N-4mkHtU3Y"
+        },
+        {
+          "label": "AAA",
+          "kind": "article",
+          "url": "https://m.entertain.naver.com/home/article/112/0003815473"
         }
       ]
     }
