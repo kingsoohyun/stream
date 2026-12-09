@@ -1,5 +1,6 @@
 {
   "items": [
+
     {
       "url": "https://www.instagram.com/p/Day2vfNx88J",
       "thumbnail": "https://pbs.twimg.com/media/HNL9SQfaoAEvIHE?format=webp&name=small",
@@ -21,14 +22,7 @@
       "desc": "Tokyo Beauty Week",
       "thumbnail": "https://pbs.twimg.com/media/HXfF40sa4AALZXf?format=webp&name=small"
     },
-    {
-      "url": "https://x.com/Kkorepo/status/2123761299897364759",
-      "date": "2026.11.20",
-      "platform": "x",
-      "account": "Kkorepo",
-      "desc": "Tokyo Beauty Week 2026",
-      "thumbnail": "https://pbs.twimg.com/media/HXkdo6RbEAA-hJd?format=webp&name=small"
-    },
+
     {
       "url": "https://x.com/benchtm/status/2105527965534872036",
       "thumbnail": "https://pbs.twimg.com/media/HThLk-kasAARBZg?format=webp&name=small",
@@ -43,6 +37,15 @@
       "account": "Kkorepo",
       "desc": "Tokyo Beauty Week 2026",
       "thumbnail": "https://pbs.twimg.com/media/HXkdo5qbMAAw7HQ?format=webp&name=small"
+    },
+
+    {
+      "url": "https://www.instagram.com/p/DgqzHR7EwsK",
+      "date": "2026.12.09",
+      "platform": "INSTAGRAM",
+      "account": "goldmedalist_official",
+      "desc": "GOLDMEDALIST",
+      "thumbnail": "https://pbs.twimg.com/media/HY-tAvCbcAAI_v3?format=webp&name=small"
     },
     {
       "url": "https://www.instagram.com/p/DggejUAkwo_",
@@ -122,6 +125,14 @@
       "account": "officialrcti",
       "desc": "RCTI Mahakarya",
       "thumbnail": "https://pbs.twimg.com/media/HQfxRzGbAAEyERC?format=webp&name=small"
+    },
+    {
+      "url": "https://x.com/Kkorepo/status/2123761299897364759",
+      "date": "2026.11.20",
+      "platform": "x",
+      "account": "Kkorepo",
+      "desc": "Tokyo Beauty Week 2026",
+      "thumbnail": "https://pbs.twimg.com/media/HXkdo6RbEAA-hJd?format=webp&name=small"
     }
   ]
 }
