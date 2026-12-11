@@ -2,6 +2,24 @@
   "updatedAt": "2026-10-11",
   "items": [
     {
+      "id": "tmi-2026",
+      "year": 2026,
+      "focus": "",
+      "people": [],
+      "text": "육군 DMZ 수색대 출신 김수현은, 北 지뢰 폭발 부상 장병 위해 3억 기부했다",
+      "tags": [
+        "DONATION"
+      ],
+      "links": [
+        {
+          "label": "NEWS",
+          "kind": "article",
+          "url": "https://n.news.naver.com/mnews/article/448/0000656760?sid=102"
+        }
+      ],
+      "pick": true
+    },
+    {
       "id": "tmi-2026-01",
       "year": 2026,
       "focus": "",
