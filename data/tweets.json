@@ -12,34 +12,39 @@
       "order": 2
     },
     {
+      "id": "2026bday",
+      "name": "🎂 2027 생일",
+      "order": 3
+    },
+    {
       "id": "2025anniv",
       "name": "✨ 데뷔 18주년",
-      "order": 3
+      "order": 4
     },
     {
       "id": "2026anniv",
       "name": "✨ 데뷔 19주년",
-      "order": 4
+      "order": 5
     },
     {
       "id": "2025h1",
       "name": "\uD83D\uDC9D 2025.03–06",
-      "order": 5
+      "order": 6
     },
     {
       "id": "2025h2",
       "name": "\uD83D\uDC9D 2025.07–12",
-      "order": 6
+      "order": 7
     },
     {
       "id": "2026h1",
       "name": "\uD83D\uDC9D 2026.01–06",
-      "order": 7
+      "order": 8
     },
     {
       "id": "2026h2",
       "name": "\uD83D\uDC9D 2026.07–12",
-      "order": 8
+      "order": 9
     }
   ],
   "items": [
