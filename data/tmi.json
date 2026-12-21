@@ -307,6 +307,44 @@
       ],
       "pick": true
     },
+
+    {
+      "id": "tmi-2000-01",
+      "year": 2020,
+      "focus": "",
+      "people": [],
+      "text": "김수현은 tvN 드라마 '사랑의 불시착'에 카메로오 출연했다.",
+      "tags": [
+        "DRAMA"
+      ],
+      "links": [
+        {
+          "label": "NEWS",
+          "kind": "article",
+          "url": "https://m.entertain.naver.com/home/article/109/0004154630"
+        }
+      ],
+      "pick": true
+    },
+    {
+      "id": "tmi-2019-01",
+      "year": 2019,
+      "focus": "",
+      "people": [],
+      "text": "김수현은 tvN 드라마 '호텔델루나'에 카메로오 출연, 마지막회 엔딩을 장식했다.",
+      "tags": [
+        "DRAMA"
+      ],
+      "links": [
+        {
+          "label": "NEWS",
+          "kind": "article",
+          "url": "https://m.entertain.naver.com/home/article/117/0003268966"
+        }
+      ],
+      "pick": true
+    },
+
     {
       "id": "tmi-2017-01",
       "groupId": "2017-interview",
