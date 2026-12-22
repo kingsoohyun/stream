@@ -3288,6 +3288,22 @@
           "url": "https://m.entertain.naver.com/home/article/108/0003493927"
         }
       ]
+    },
+    {
+      "date": "2027.03.12",
+      "country": "🇹🇼 대만",
+      "city": "가오슝",
+      "venue": "가오슝 드림몰 맞은편 광장",
+      "title": "2027 시대 벚꽃축제",
+      "lat": 22.6203348,
+      "lng": 120.3120375,
+      "links": [
+        {
+          "label": "\uD83C\uDF38",
+          "kind": "instagram",
+          "url": "https://www.instagram.com/p/DhO0pi5mY9u/"
+        }
+      ]
     }
   ]
 }
