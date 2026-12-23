@@ -3224,9 +3224,8 @@
         {
           "label": "ORICON NEWS",
           "kind": "article",
-          "url":  "https://www.oricon.co.jp/news/2493991/full/"
+          "url": "https://www.oricon.co.jp/news/2493991/full/"
         },
-
         {
           "label": "Kstyle",
           "kind": "article",
@@ -3236,6 +3235,21 @@
           "label": "입국",
           "kind": "article",
           "url": "https://m.entertain.naver.com/home/article/433/0000132550"
+        },
+        {
+          "label": "\uD83C\uDFA5",
+          "kind": "youtube",
+          "url": "https://www.instagram.com/p/Df6ywH0uQ9f/"
+        },
+        {
+          "label": "\uD83C\uDFA5",
+          "kind": "youtube",
+          "url": "https://www.instagram.com/p/Df9LTAESNjz/"
+        },
+        {
+          "label": "\uD83C\uDFA5",
+          "kind": "youtube",
+          "url": "https://www.instagram.com/p/Df7FZIdJNt0"
         }
       ]
     },
